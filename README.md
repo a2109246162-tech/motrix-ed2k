@@ -30,6 +30,7 @@ It is not a reskin and it does not pretend a dead hash can download. The app par
 | --- | --- | --- | --- |
 | [macOS 12 Edition](https://github.com/a2109246162-tech/motrix-macos12) | ✅ | ❌ | Monterey users who want the original Motrix feature set |
 | **ED2K Edition** (this repo) | ✅ | ✅ | Monterey users who need ED2K links, sharing and contribution stats |
+| [ED2K Edition for Windows](https://github.com/a2109246162-tech/motrix-ed2k-windows) | — (Windows) | ✅ | Windows 10/11 users who need ED2K links, sharing and contribution stats |
 
 ## What actually gets downloaded
 
@@ -205,6 +206,12 @@ The engine lives in `ed2k-engine/`; see [`ed2k-engine/README.md`](./ed2k-engine/
 - End-to-end ED2K test: a 3.3 MB PDF completed, finalized under its original name, and `file` reports `PDF document, version 1.6`.
 - Live-source test: Ubuntu 20.04 connected to 11 peers and downloaded at roughly 100–200 KB/s; a dead Deepin 20.5 hash stayed at 0 peers.
 - App launches on macOS 12.7.6, aria2-next starts with server and Kad lists, and the task inspector labels ED2K tasks as `ED2K`.
+
+## Safety and compliance
+
+- This project only provides download-tool capability. Please only download content you are entitled to obtain.
+- The bundled aria2-next engine is GPL-2.0; source availability for distributed builds is documented in [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md). Motrix and this fork's patches are MIT.
+- Example links in this repository are for format testing only.
 
 ## Known limitations
 
